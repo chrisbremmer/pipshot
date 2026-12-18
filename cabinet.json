@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-pipshot-577ba6d0",
+  "title": "Pipshot",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-pipshot-577ba6d0-a.gbc",
+      "sha256": "577ba6d05f8ab9620248e87c558fef2d61eb7ca7d1d56717efa219a4a2752f04",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Ricochet arcade puzzle"
+  ],
+  "description": "Hold B in flight to slow the beetle and aim a mushroom kick. Bank through a starfruit after spending it to kick again.",
+  "controls": [
+    "Left / Right aim. Up centers. Down mirrors.",
+    "A shoots and advances.",
+    "Hold B in flight. Left / Right steer, Up / Down set high or low. Release B to kick.",
+    "Start plays or pauses for help.",
+    "Select retries the grove or toggles sound on the title screen."
+  ],
+  "instructions": "Pick every fruit in five pocket orchards before your shots run out. Earn an ace for each one-shot clear and return at dusk for a tougher harvest.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/pipshot",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
